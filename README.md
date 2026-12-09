@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/lakshmitarun/DSA/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [1861-rotating-the-box](https://github.com/lakshmitarun/DSA/tree/master/1861-rotating-the-box) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/lakshmitarun/DSA/tree/master/1877-minimize-maximum-pair-sum-in-array) |
+| [2486-append-characters-to-string-to-make-subsequence](https://github.com/lakshmitarun/DSA/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 ## Sorting
 |  |
 | ------- |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0917-reverse-only-letters](https://github.com/lakshmitarun/DSA/tree/master/0917-reverse-only-letters) |
 | [0925-long-pressed-name](https://github.com/lakshmitarun/DSA/tree/master/0925-long-pressed-name) |
 | [1768-merge-strings-alternately](https://github.com/lakshmitarun/DSA/tree/master/1768-merge-strings-alternately) |
+| [2486-append-characters-to-string-to-make-subsequence](https://github.com/lakshmitarun/DSA/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -229,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0611-valid-triangle-number](https://github.com/lakshmitarun/DSA/tree/master/0611-valid-triangle-number) |
 | [0948-bag-of-tokens](https://github.com/lakshmitarun/DSA/tree/master/0948-bag-of-tokens) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/lakshmitarun/DSA/tree/master/1877-minimize-maximum-pair-sum-in-array) |
+| [2486-append-characters-to-string-to-make-subsequence](https://github.com/lakshmitarun/DSA/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 ## Data Stream
 |  |
 | ------- |
