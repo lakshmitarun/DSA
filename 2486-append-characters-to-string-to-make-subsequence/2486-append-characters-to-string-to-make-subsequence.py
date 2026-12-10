@@ -1,12 +1,10 @@
 class Solution:
     def appendCharacters(self, s: str, t: str) -> int:
-        s=list(s)
-        t=list(t)
-        left=0
-        right=0
-        while left<len(s) and right<len(t):
-            if s[left]==t[right]:
-                right+=1
-            left+=1
-        ans=(len(t)-right)
-        return ans
+        l=0
+        r=0
+        while l<len(s) and r<len(t):
+            if s[l]==t[r]:
+                r+=1
+            l+=1
+        ans=len(t)-r
+        return ans     
