@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/lakshmitarun/DSA/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2337-move-pieces-to-obtain-a-string](https://github.com/lakshmitarun/DSA/tree/master/2337-move-pieces-to-obtain-a-string) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/lakshmitarun/DSA/tree/master/2486-append-characters-to-string-to-make-subsequence) |
+| [2825-make-string-a-subsequence-using-cyclic-increments](https://github.com/lakshmitarun/DSA/tree/master/2825-make-string-a-subsequence-using-cyclic-increments) |
 | [2938-separate-black-and-white-balls](https://github.com/lakshmitarun/DSA/tree/master/2938-separate-black-and-white-balls) |
 ## Sorting
 |  |
@@ -162,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1768-merge-strings-alternately](https://github.com/lakshmitarun/DSA/tree/master/1768-merge-strings-alternately) |
 | [2337-move-pieces-to-obtain-a-string](https://github.com/lakshmitarun/DSA/tree/master/2337-move-pieces-to-obtain-a-string) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/lakshmitarun/DSA/tree/master/2486-append-characters-to-string-to-make-subsequence) |
+| [2825-make-string-a-subsequence-using-cyclic-increments](https://github.com/lakshmitarun/DSA/tree/master/2825-make-string-a-subsequence-using-cyclic-increments) |
 | [2938-separate-black-and-white-balls](https://github.com/lakshmitarun/DSA/tree/master/2938-separate-black-and-white-balls) |
 ## Bracket Sequences
 |  |
