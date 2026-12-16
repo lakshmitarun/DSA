@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/lakshmitarun/DSA/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1672-richest-customer-wealth](https://github.com/lakshmitarun/DSA/tree/master/1672-richest-customer-wealth) |
 | [1695-maximum-erasure-value](https://github.com/lakshmitarun/DSA/tree/master/1695-maximum-erasure-value) |
+| [1813-sentence-similarity-iii](https://github.com/lakshmitarun/DSA/tree/master/1813-sentence-similarity-iii) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/lakshmitarun/DSA/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [1861-rotating-the-box](https://github.com/lakshmitarun/DSA/tree/master/1861-rotating-the-box) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/lakshmitarun/DSA/tree/master/1877-minimize-maximum-pair-sum-in-array) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/lakshmitarun/DSA/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/lakshmitarun/DSA/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [1768-merge-strings-alternately](https://github.com/lakshmitarun/DSA/tree/master/1768-merge-strings-alternately) |
+| [1813-sentence-similarity-iii](https://github.com/lakshmitarun/DSA/tree/master/1813-sentence-similarity-iii) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/lakshmitarun/DSA/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [1861-rotating-the-box](https://github.com/lakshmitarun/DSA/tree/master/1861-rotating-the-box) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/lakshmitarun/DSA/tree/master/1877-minimize-maximum-pair-sum-in-array) |
@@ -161,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0917-reverse-only-letters](https://github.com/lakshmitarun/DSA/tree/master/0917-reverse-only-letters) |
 | [0925-long-pressed-name](https://github.com/lakshmitarun/DSA/tree/master/0925-long-pressed-name) |
 | [1768-merge-strings-alternately](https://github.com/lakshmitarun/DSA/tree/master/1768-merge-strings-alternately) |
+| [1813-sentence-similarity-iii](https://github.com/lakshmitarun/DSA/tree/master/1813-sentence-similarity-iii) |
 | [2337-move-pieces-to-obtain-a-string](https://github.com/lakshmitarun/DSA/tree/master/2337-move-pieces-to-obtain-a-string) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/lakshmitarun/DSA/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [2825-make-string-a-subsequence-using-cyclic-increments](https://github.com/lakshmitarun/DSA/tree/master/2825-make-string-a-subsequence-using-cyclic-increments) |
