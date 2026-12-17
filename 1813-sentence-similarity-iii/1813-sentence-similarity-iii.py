@@ -21,4 +21,4 @@ class Solution:
         if end1<left or end2<right:
             return True
         else:
-            return False
+            return False 
