@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/lakshmitarun/DSA/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [1901-find-a-peak-element-ii](https://github.com/lakshmitarun/DSA/tree/master/1901-find-a-peak-element-ii) |
 | [2104-sum-of-subarray-ranges](https://github.com/lakshmitarun/DSA/tree/master/2104-sum-of-subarray-ranges) |
+| [2109-adding-spaces-to-a-string](https://github.com/lakshmitarun/DSA/tree/master/2109-adding-spaces-to-a-string) |
 ## Hash Table
 |  |
 | ------- |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/lakshmitarun/DSA/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [1861-rotating-the-box](https://github.com/lakshmitarun/DSA/tree/master/1861-rotating-the-box) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/lakshmitarun/DSA/tree/master/1877-minimize-maximum-pair-sum-in-array) |
+| [2109-adding-spaces-to-a-string](https://github.com/lakshmitarun/DSA/tree/master/2109-adding-spaces-to-a-string) |
 | [2337-move-pieces-to-obtain-a-string](https://github.com/lakshmitarun/DSA/tree/master/2337-move-pieces-to-obtain-a-string) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/lakshmitarun/DSA/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [2825-make-string-a-subsequence-using-cyclic-increments](https://github.com/lakshmitarun/DSA/tree/master/2825-make-string-a-subsequence-using-cyclic-increments) |
@@ -164,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0925-long-pressed-name](https://github.com/lakshmitarun/DSA/tree/master/0925-long-pressed-name) |
 | [1768-merge-strings-alternately](https://github.com/lakshmitarun/DSA/tree/master/1768-merge-strings-alternately) |
 | [1813-sentence-similarity-iii](https://github.com/lakshmitarun/DSA/tree/master/1813-sentence-similarity-iii) |
+| [2109-adding-spaces-to-a-string](https://github.com/lakshmitarun/DSA/tree/master/2109-adding-spaces-to-a-string) |
 | [2337-move-pieces-to-obtain-a-string](https://github.com/lakshmitarun/DSA/tree/master/2337-move-pieces-to-obtain-a-string) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/lakshmitarun/DSA/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [2825-make-string-a-subsequence-using-cyclic-increments](https://github.com/lakshmitarun/DSA/tree/master/2825-make-string-a-subsequence-using-cyclic-increments) |
@@ -228,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0735-asteroid-collision](https://github.com/lakshmitarun/DSA/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/lakshmitarun/DSA/tree/master/0844-backspace-string-compare) |
+| [2109-adding-spaces-to-a-string](https://github.com/lakshmitarun/DSA/tree/master/2109-adding-spaces-to-a-string) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
