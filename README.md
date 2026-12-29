@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0986-interval-list-intersections](https://github.com/lakshmitarun/DSA/tree/master/0986-interval-list-intersections) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/lakshmitarun/DSA/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/lakshmitarun/DSA/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
+| [1750-minimum-length-of-string-after-deleting-similar-ends](https://github.com/lakshmitarun/DSA/tree/master/1750-minimum-length-of-string-after-deleting-similar-ends) |
 | [1768-merge-strings-alternately](https://github.com/lakshmitarun/DSA/tree/master/1768-merge-strings-alternately) |
 | [1813-sentence-similarity-iii](https://github.com/lakshmitarun/DSA/tree/master/1813-sentence-similarity-iii) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/lakshmitarun/DSA/tree/master/1855-maximum-distance-between-a-pair-of-values) |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0844-backspace-string-compare](https://github.com/lakshmitarun/DSA/tree/master/0844-backspace-string-compare) |
 | [0917-reverse-only-letters](https://github.com/lakshmitarun/DSA/tree/master/0917-reverse-only-letters) |
 | [0925-long-pressed-name](https://github.com/lakshmitarun/DSA/tree/master/0925-long-pressed-name) |
+| [1750-minimum-length-of-string-after-deleting-similar-ends](https://github.com/lakshmitarun/DSA/tree/master/1750-minimum-length-of-string-after-deleting-similar-ends) |
 | [1768-merge-strings-alternately](https://github.com/lakshmitarun/DSA/tree/master/1768-merge-strings-alternately) |
 | [1813-sentence-similarity-iii](https://github.com/lakshmitarun/DSA/tree/master/1813-sentence-similarity-iii) |
 | [2109-adding-spaces-to-a-string](https://github.com/lakshmitarun/DSA/tree/master/2109-adding-spaces-to-a-string) |
